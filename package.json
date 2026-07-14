@@ -1,0 +1,20 @@
+﻿{
+  "name": "data-intelligence-saas-case-study",
+  "version": "1.0.0",
+  "description": "Public-safe SaaS analytics case study with Python ETL and JavaScript portal access demos.",
+  "private": false,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test tests-js/*.test.js"
+  },
+  "keywords": [
+    "saas",
+    "analytics",
+    "superset",
+    "postgresql",
+    "etl",
+    "data-engineering",
+    "business-intelligence"
+  ],
+  "license": "MIT"
+}
