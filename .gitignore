@@ -1,0 +1,8 @@
+﻿**pycache**/
+.pytest_cache/
+*.pyc
+.env
+.env.*
+!.env.example
+*.csv.bak
+examples/generated_classified_shipments.csv

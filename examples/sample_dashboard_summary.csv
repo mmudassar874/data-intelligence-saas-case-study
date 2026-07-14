@@ -1,0 +1,5 @@
+﻿month_start,category_l1,category_l2,shipment_count,total_quantity,total_value_usd,avg_price_usd
+2026-01-01,Apparel,Shirts,1,1200,5400,4.50
+2026-01-01,Apparel,Trousers,1,800,6600,8.25
+2026-02-01,Home Textile,Bed Linen,1,500,6000,12.00
+2026-02-01,Yarn,Cotton Yarn,1,3000,6300,2.10

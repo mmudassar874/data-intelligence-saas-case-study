@@ -1,0 +1,3 @@
+﻿shipment_id,raw_description,normalized_description,suggested_keywords,reason
+5,unknown textile sample,unknown textile sample,textile,sample required manual review
+6,mixed fiber accessory,mixed fiber accessory,accessory,keyword not found in rulebook

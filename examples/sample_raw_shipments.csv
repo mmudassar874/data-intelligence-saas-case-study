@@ -1,0 +1,5 @@
+﻿shipment_date,exporter,importer,hs_code,raw_description,quantity,unit,unit_price_usd,value_usd
+2026-01-12,Alpha Textiles,North Retail,6109.1000,cotton knitted shirt for men,1200,pcs,4.50,5400
+2026-01-18,Beta Mills,West Brands,6204.6200,women denim trousers,800,pcs,8.25,6600
+2026-02-03,Gamma Weaving,East Home,6302.3100,cotton bed linen set,500,sets,12.00,6000
+2026-02-21,Delta Yarn,Global Fabric,5205.1200,combed cotton yarn,3000,kg,2.10,6300
